@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,24 service pages and a list page; no warnings,Built 24 service pages from 24 rows; no warnings,Pass,tests/T01.log; site/index.html
+T02,Missing or empty input,Empty file: empty-state page. Missing price: warning and 'Not provided' shown,Empty file built 0 pages; missing price logged a warning and built 1 page,Pass,tests/T02a.log; tests/T02b.log; tests/out-empty; tests/out-missing
+T03,Constraint violation,Row with duration -5 and slot 25:00 is rejected,Row rejected for duration_min and available_slot; 0 pages built,Pass,tests/T03.log; tests/out-invalid
+T04,Responsive width,No horizontal overflow at 360 px and 1280 px,Page width equalled viewport width on list page and one service page,Pass,tests/layout.log; tests/index-360.png; tests/index-1280.png

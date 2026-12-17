@@ -1,0 +1,5 @@
+json==csv True
+360 site/index.html scrollWidth 360
+360 site/services/SERVICE-0001.html scrollWidth 360
+1280 site/index.html scrollWidth 1280
+1280 site/services/SERVICE-0001.html scrollWidth 1280
